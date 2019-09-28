@@ -2,7 +2,7 @@
 
 ## Prio normal
 
- * [ ] Aufzeichnung von demanded_street_sections in der History
+ * [x] Aufzeichnung von demanded_street_sections in der History
  * [ ] Versand der E-Mail an das Pk
  * [ ] Mailingliste eintragen
  * [ ] Schutz von Daten (Straßenabschnitt, E-Mail), die schon jemand bearbeitet hat
